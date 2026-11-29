@@ -9,11 +9,11 @@ nav_order: 4
 
 #### Funded PhD positions:
 
-I am offering a fully funded PhD position on [Trustworthy Generative AI in Healthcare](https://www.kcl.ac.uk/dentistry/research/phd-opportunities-folder/cocts-trustworthy-generative-ai-in-healthcare), co-supervised with [Yali Du](https://yalidu.github.io/). The studentship runs for 3 years and covers tuition fees at the home or international rate plus a stipend at the UKRI London rate, for a 1 February, 1 June or 1 October 2027 start. The deadline is 30 September 2026.
+I am offering a funded PhD position on [Diffusion/LLM Powered Generative AI with Healthcare Applications](https://www.kcl.ac.uk/dentistry/research/phd-opportunities-folder/cocts-diffusionllm-powered-generative-ai-with-healthcare-applications), co-supervised with [Ayan Das](https://www.kcl.ac.uk/people/ayan-das-1), for a 1 February 2027 start. Applications are assessed on a rolling basis, so please apply early. The deadline is 31 October 2026.
 
 <br>
 
-I am also offering a funded PhD position on [Diffusion/LLM Powered Generative AI with Healthcare Applications](https://www.kcl.ac.uk/dentistry/research/phd-opportunities-folder/cocts-diffusionllm-powered-generative-ai-with-healthcare-applications), co-supervised with [Ayan Das](https://www.kcl.ac.uk/people/ayan-das-1), for a 1 February 2027 start. Applications are assessed on a rolling basis, so please apply early. The deadline is 31 October 2026.
+I also support applications to the [King's-China Scholarship Council PhD Scholarship programme (K-CSC)](https://www.kcl.ac.uk/study/funding/funding-opportunities/kings-china-scholarship-council-phd-scholarship-programme-k-csc) for a 2027-28 start. King's waives the tuition fees and the CSC pays a living allowance, for up to four years. The scholarship is open to citizens and permanent residents of China, and the King's application deadline is 1 January 2027.
 
 <br>
 
