@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I gave an invited talk in the Artificial Intelligence session of the Annual Scientific Conference of the [Association of British Academic Oral and Maxillofacial Surgeons (ABAOMS)](https://abaoms.org/) at the Institute of Physics, London.
+I gave an invited talk in the Artificial Intelligence session of the Annual Scientific Conference of the [Association of British Academic Oral and Maxillofacial Surgeons (ABAOMS)](https://abaoms.org/) in London.
