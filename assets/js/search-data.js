@@ -200,7 +200,7 @@ ninja.data = [{
           section: "News",},{id: "news-i-spoke-on-a-panel-on-the-dental-workforce-and-innovation-in-care-delivery-at-the-westminster-health-forum-policy-conference-next-steps-for-dentistry-in-england-access-prevention-and-reform-on-the-safe-adoption-of-ai-in-dental-practice",
           title: 'I spoke on a panel on the dental workforce and innovation in care...',
           description: "",
-          section: "News",},{id: "news-i-gave-an-invited-talk-in-the-artificial-intelligence-session-of-the-annual-scientific-conference-of-the-association-of-british-academic-oral-and-maxillofacial-surgeons-abaoms-at-the-institute-of-physics-london",
+          section: "News",},{id: "news-i-gave-an-invited-talk-in-the-artificial-intelligence-session-of-the-annual-scientific-conference-of-the-association-of-british-academic-oral-and-maxillofacial-surgeons-abaoms-in-london",
           title: 'I gave an invited talk in the Artificial Intelligence session of the Annual...',
           description: "",
           section: "News",},{id: "news-i-gave-an-invited-talk-to-the-community-of-practice-at-the-institute-of-dentistry-queen-mary-university-of-london",
