@@ -206,6 +206,12 @@ ninja.data = [{
           section: "News",},{id: "news-i-gave-an-invited-online-talk-to-the-community-of-practice-at-the-institute-of-dentistry-queen-mary-university-of-london",
           title: 'I gave an invited online talk to the Community of Practice at the...',
           description: "",
+          section: "News",},{id: "news-welcome-tangzheng-lian-to-the-group-tangzheng-joins-us-as-a-research-associate-on-the-horizon-europe-project-biofactory",
+          title: 'Welcome Tangzheng Lian to the group! Tangzheng joins us as a Research Associate...',
+          description: "",
+          section: "News",},{id: "news-i-presented-our-project-funded-by-the-mps-foundation-trustworthy-ai-supported-dental-record-self-auditing-and-risk-mitigation-at-its-webinar-a-panel-discussion-followed-with-george-wright-dental-director-of-dental-protection-and-dr-raj-rattan-mbe-chaired-by-adrian-jackson-head-of-the-mps-foundation",
+          title: 'I presented our project funded by The MPS Foundation, Trustworthy AI-supported dental record...',
+          description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
@@ -266,6 +272,11 @@ ninja.data = [{
           description: "PhD student (2025-)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/People_Ruiyang_Hao/";
+            },},{id: "projects-tangzheng-lian",
+          title: 'Tangzheng Lian',
+          description: "Research Associate (2026-)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/People_Tangzheng_Lian/";
             },},{id: "projects-weidong-liang",
           title: 'Weidong Liang',
           description: "Research Associate (2026-)",
